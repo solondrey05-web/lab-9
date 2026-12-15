@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPlatform — Интерактивная викторина (Вариант 14)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Левое меню в стиле EduPlatform -->
+  <aside class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">E</div>
+      <div class="logo-text">
+        <h2>EduPlatform</h2>
+        <span>Онлайн-обучение</span>
+      </div>
+    </div>
+
+    <ul class="nav-list">
+      <li class="nav-item"><span>🏠 Главная</span> <span class="badge">2</span></li>
+      <li class="nav-item"><span>📚 Курсы</span></li>
+      <li class="nav-item"><span>🎓 Мои курсы</span></li>
+      <li class="nav-item active"><span>📝 Интерактивная викторина</span></li>
+      <li class="nav-item"><span>📅 Календарь</span></li>
+      <li class="nav-item"><span>📈 Успеваемость</span></li>
+      <li class="nav-item"><span>💬 Сообщения</span> <span class="badge">3</span></li>
+      <li class="nav-item"><span>⚙️ Настройки</span></li>
+    </ul>
+
+    <div class="premium-box">
+      <h4>👑 Премиум-доступ</h4>
+      <p>Больше курсов, тестов и сертификатов</p>
+      <button class="premium-btn" type="button">Перейти</button>
+    </div>
+  </aside>
+
+  <!-- Основная рабочая область -->
+  <main class="main">
+    <header class="header">
+      <div class="header-title">
+        <h1>Добро пожаловать, Анна! 👋</h1>
+        <p>Проверьте свои знания по веб-разработке и работе с DOM</p>
+      </div>
+      <div class="user-profile">
+        <div class="avatar">АС</div>
+        <div>
+          <strong style="font-size: 14px; display: block;">Анна Смирнова</strong>
+          <span style="font-size: 12px; color: #64748b;">Студент</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Карточки статистики -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon blue">📘</div>
+        <div class="stat-info">
+          <span>Текущий тест</span>
+          <strong>Основы JS и DOM</strong>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green">✅</div>
+        <div class="stat-info">
+          <span>Набрано баллов</span>
+          <strong id="live-score">0 из 5</strong>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon purple">📊</div>
+        <div class="stat-info">
+          <span>Прогресс прохождения</span>
+          <strong id="live-percent">0%</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Карточка самой викторины -->
+    <section class="quiz-card">
+      <!-- Экран вопроса -->
+      <div id="quiz-screen">
+        <div class="quiz-top">
+          <span class="step-indicator" id="question-counter">Вопрос 1 из 5</span>
+          <span style="font-size: 13px; color: #64748b;">Выберите один правильный вариант</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <h2 class="question-text" id="question-text">Загрузка вопроса...</h2>
+
+        <div class="options-list" id="options-container"></div>
+
+        <div class="feedback-box" id="feedback-box"></div>
+
+        <div class="quiz-footer">
+          <span style="font-size: 13px; color: #64748b;">После выбора ответа изменить его нельзя</span>
+          <button class="btn-primary" id="next-btn" type="button">Далее →</button>
+        </div>
+      </div>
+
+      <!-- Итоговый экран -->
+      <div class="result-screen" id="result-screen">
+        <div class="result-circle">
+          <strong id="final-percent">0%</strong>
+          <span>результат</span>
+        </div>
+        <h2 id="result-title">Викторина завершена!</h2>
+        <p id="result-summary">Вы ответили правильно на 0 из 5 вопросов.</p>
+        <button class="btn-primary" id="restart-btn" type="button">🔄 Пройти заново</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
